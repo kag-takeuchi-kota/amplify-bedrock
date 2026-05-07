@@ -1,0 +1,12 @@
+.env
+.vscode
+
+**/.mastra
+**/.turbo
+**/dist
+**/node_modules
+
+packages/*
+!packages/typescript-config
+apps/*
+!apps/agent
